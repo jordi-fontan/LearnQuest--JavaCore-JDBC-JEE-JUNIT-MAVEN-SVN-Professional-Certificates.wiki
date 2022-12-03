@@ -30,3 +30,17 @@ And JUnit vintage provides a TestEngine for running JUnit 3 and 4 based tests on
 
 ![imagen](https://user-images.githubusercontent.com/63612112/205439337-4aa296b3-f549-4b3a-a5c5-6a076f32232c.png)
 
+***
+
+* JUnit allows you to write your tests in the Java language as opposed to another testing script. 
+* You don't have to worry about type conversions, mitch matches between languages and
+* additional components to be added.
+*  It's very easy.
+*  You have the full power of Java should you ever need it and 
+* tests run extremely fast 
+
+***
+
+![imagen](https://user-images.githubusercontent.com/63612112/205439974-37037fd5-8e89-4225-bafb-fe29c1d36309.png)
+
+
